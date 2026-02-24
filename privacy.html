@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SWRTLink - Privacy Policy</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #333; line-height: 1.6; }
+        h1 { color: #1a1a1a; border-bottom: 2px solid #2F5496; padding-bottom: 10px; }
+        h2 { color: #2F5496; margin-top: 30px; }
+        p { margin: 10px 0; }
+        .updated { color: #666; font-style: italic; }
+        table { border-collapse: collapse; width: 100%; margin: 15px 0; }
+        th, td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+        th { background: #f5f5f5; }
+    </style>
+</head>
+<body>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: 23 February 2026</p>
+
+    <h2>1. Introduction</h2>
+    <p>This Privacy Policy explains how SWRTLink ("the App"), operated by Saffron Walden Round Table ("we", "us", "our"), collects, uses, and protects your information when you use our expense tracking and QuickBooks Online integration service.</p>
+
+    <h2>2. Information We Collect</h2>
+    <table>
+        <tr><th>Data Type</th><th>Examples</th><th>Purpose</th></tr>
+        <tr><td>Member names</td><td>First and last names of Round Table members</td><td>Expense split calculation and QBO record-keeping</td></tr>
+        <tr><td>Receipt data</td><td>Vendor names, amounts, line items, images</td><td>Expense categorisation and recording</td></tr>
+        <tr><td>Expense splits</td><td>Per-member amounts owed</td><td>Allocation tracking and QBO journal entries</td></tr>
+        <tr><td>Telegram messages</td><td>Messages sent to the group chat relating to expenses</td><td>Processing expense instructions and context</td></tr>
+        <tr><td>QuickBooks Online data</td><td>Account IDs, account balances, transaction records</td><td>Recording expenses and tracking member balances</td></tr>
+    </table>
+
+    <h2>3. How We Use Your Information</h2>
+    <p>We use the collected information solely to:</p>
+    <ul>
+        <li>Process and categorise social night expenses</li>
+        <li>Calculate fair expense splits among attendees</li>
+        <li>Record transactions in QuickBooks Online</li>
+        <li>Track member account balances</li>
+        <li>Generate expense reports and Excel summaries</li>
+    </ul>
+
+    <h2>4. QuickBooks Online Integration</h2>
+    <p>The App connects to QuickBooks Online using Intuit's OAuth 2.0 authentication. We access the following QBO data:</p>
+    <ul>
+        <li><strong>Read:</strong> Chart of Accounts, account balances, existing transactions</li>
+        <li><strong>Write:</strong> Purchase transactions (expenses), Journal Entries (member splits)</li>
+    </ul>
+    <p>We do not access payroll data, customer payment information, or any QBO data unrelated to expense tracking. Access tokens are stored securely and never exposed in client-side code or logs.</p>
+
+    <h2>5. Data Storage and Security</h2>
+    <ul>
+        <li>Data is stored in a secured PostgreSQL database</li>
+        <li>API credentials are stored in environment variables, not in source code</li>
+        <li>OAuth tokens are refreshed automatically and never hardcoded</li>
+        <li>The App source code repository excludes all credentials via .gitignore</li>
+    </ul>
+
+    <h2>6. Data Sharing</h2>
+    <p>We do not sell, trade, or share your personal information with third parties. Data is shared only with:</p>
+    <ul>
+        <li><strong>Intuit/QuickBooks Online:</strong> Transaction data written via the API as authorised</li>
+        <li><strong>Anthropic (Claude AI):</strong> Receipt images and text are processed for OCR and expense categorisation. No data is retained by the AI service beyond the processing session.</li>
+        <li><strong>Telegram:</strong> Expense summaries are posted to the authorised group chat</li>
+    </ul>
+
+    <h2>7. Data Retention</h2>
+    <p>We retain expense data for as long as needed for Round Table financial record-keeping. Receipt images and message logs are retained for the current financial year plus one additional year. You may request deletion of your personal data by contacting the app administrator.</p>
+
+    <h2>8. Your Rights</h2>
+    <p>You have the right to:</p>
+    <ul>
+        <li>Request access to the personal data we hold about you</li>
+        <li>Request correction of inaccurate data</li>
+        <li>Request deletion of your data (subject to financial record-keeping requirements)</li>
+        <li>Disconnect the QuickBooks Online integration at any time via your QBO account settings</li>
+    </ul>
+
+    <h2>9. Intuit Data Deletion</h2>
+    <p>If you disconnect the App from QuickBooks Online, we will cease all API access immediately. You may request that we delete any locally stored copies of QBO data by contacting the app administrator.</p>
+
+    <h2>10. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Changes will be communicated through the Round Table group.</p>
+
+    <h2>11. Contact</h2>
+    <p>For questions about this Privacy Policy or to exercise your data rights, contact the app administrator via the Saffron Walden Round Table group.</p>
+</body>
+</html>
